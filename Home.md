@@ -1,11 +1,6 @@
 # Plugins ChatGPT
 
-![chatgpt](../../core/plugins/chatgpt/assets/images/chatgpt.png =100x*)
-
-
 Plugin qui permet de poser une question à ChatGPT en pasant par son API.
-
-
 --- 
 
 ## Fonctionnement :
